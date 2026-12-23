@@ -9,6 +9,6 @@ Cold Inferno'nun ücretsiz demosu. Windows 10 ve 11, 64 bit.
 Dosya dijital olarak imzalı değil, bu yüzden Windows ilk açılışta uyarı gösterebilir. İndirdiğin dosyanın SHA-256 değerini
 sürüm notundakiyle karşılaştırabilirsin.
 
-Site: https://coldinfernogame.pages.dev
+Site: https://coldinferno.eyebridgestudios.workers.dev
 
 © 2026 Eye Bridge Studios. Tüm hakları saklıdır.
