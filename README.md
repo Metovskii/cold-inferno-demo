@@ -11,4 +11,4 @@ sürüm notundakiyle karşılaştırabilirsin.
 
 Site: https://coldinferno.eyebridgestudios.workers.dev
 
-© 2026 Mete Demirdaş. Tüm hakları saklıdır.
+© 2026 Eye Bridge Studios. Tüm hakları saklıdır.
